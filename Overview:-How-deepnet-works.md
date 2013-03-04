@@ -11,4 +11,4 @@ python trainer.py examples/ff/model.pbtxt examples/ff/train.pbtxt examples/ff/ev
 ```
 These three files are written as human-readable protocol buffers (pbtxt). Protocol Buffers are a way of encoding structured data that is easy to extend and fast to (de)serialize. Both these features are important for doing experiments with deep learning models.
 
-The result of training is written out periodically to disk as a serialized protocol buffer. This output file contains all the 
+The result of training is written out periodically to disk as a serialized protocol buffer. This output file contains the model parameters - weights and biases for each layer.
