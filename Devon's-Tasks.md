@@ -1,1 +1,0 @@
-Retool Dataset class to be simpler and follow more general data formats instead of specific datasets.
